@@ -1,11 +1,13 @@
 import { createRouter, createWebHashHistory } from "vue-router";
 import Dashboard from "../components/Dashboard.vue";
+import PlantillaBase from "../components/PlantillaBase.vue";
 import EjemploUno from "../components/EjemploUno.vue";
 import EjemploDos from "../components/EjemploDos.vue";
 
 export const links = [
-    {name: "Ejemplo 1", to: "/ejemplo1", component: EjemploUno },
-    {name: "Ejemplo 2", to: "/ejemplo2", component: EjemploDos},
+     {name: "Plantilla Base", to: "/plantilla", component: PlantillaBase },
+     {name: "Ejemplo 1", to: "/ejemplo1", component: EjemploUno },
+     {name: "Ejemplo 2", to: "/ejemplo2", component: EjemploDos},
     
 ];
 
