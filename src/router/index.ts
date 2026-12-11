@@ -3,11 +3,13 @@ import Dashboard from "../components/Dashboard.vue";
 import PlantillaBase from "../components/PlantillaBase.vue";
 import EjemploUno from "../components/EjemploUno.vue";
 import EjemploDos from "../components/EjemploDos.vue";
+import EjemploTres from "../components/EjemploTres.vue";
 
 export const links = [
      {name: "Plantilla Base", to: "/plantilla", component: PlantillaBase },
      {name: "Ejemplo 1", to: "/ejemplo1", component: EjemploUno },
      {name: "Ejemplo 2", to: "/ejemplo2", component: EjemploDos},
+     {name: "Ejemplo 3", to: "/ejemplo3", component: EjemploTres},
     
 ];
 
