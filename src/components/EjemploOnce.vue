@@ -3,6 +3,9 @@
 import p5 from 'p5';
 import { useP5 } from '../composables/useP5';
 import { onMounted } from 'vue';
+// Ejemplo 11: fuegos artificiales interactivos
+// Las explosiones salen automáticamente, pero puedes hacer click donde quieras que aparezca una :D
+// También puedes mover el ratón en la dirección en la que quieras que giren :p
 
 
 const { continens } = useP5((p: p5) => {
